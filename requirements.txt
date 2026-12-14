@@ -1,0 +1,6 @@
+pygame-ce
+librosa
+numpy
+syncedlyrics
+curl_cffi
+beautifulsoup4
